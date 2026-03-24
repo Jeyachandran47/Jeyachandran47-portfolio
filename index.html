@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeya Chandran K - AI & Full Stack Developer</title>
+    <meta name="description"
+        content="Portfolio of Jeya Chandran K, a final year Computer Science Engineering student specializing in AI and Full Stack Development.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <!-- Boxicons for Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Devicon -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <a href="#" class="logo">JC.</a>
+        <div class="bx bx-menu" id="menu-icon"></div>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+            <i class='bx bx-moon' id="theme-icon"></i>
+        </button>
+        <nav class="navbar">
+            <a href="#home" class="active magnetic">Home</a>
+            <a href="#about" class="magnetic">About</a>
+            <a href="#skills" class="magnetic">Skills</a>
+            <a href="#projects" class="magnetic">Projects</a>
+            <a href="#experience" class="magnetic">Experience</a>
+            <a href="#education" class="magnetic">Education</a>
+            <a href="#contact" class="magnetic">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="home" id="home">
+        <!-- Canvas for particle background -->
+        <canvas id="particle-canvas"></canvas>
+        <div class="home-content z-index-1">
+            <div class="home-info fade-in">
+                <h3>Hello, It's Me</h3>
+                <h1>Jeya Chandran K</h1>
+                <h3>And I'm a <span class="typing-text"></span></h3>
+                <p>A passionate final year Computer Science student specializing in AI integration, web development, and
+                    scalable software solutions. Crafting elegant and dynamic user experiences.</p>
+
+                <div class="social-links">
+                    <a href="https://github.com/Jeyachandran47" target="_blank" class="magnetic"><i
+                            class='bx bxl-github'></i></a>
+                    <a href="https://linkedin.com/in/Jeya-Chandran" target="_blank" class="magnetic"><i
+                            class='bx bxl-linkedin'></i></a>
+                    <a href="https://leetcode.com/Jeyachandran0407/" target="_blank" class="magnetic"><i
+                            class='bx bx-code-alt'></i></a>
+                    <a href="mailto:jeyachandran2k19@gmail.com" class="magnetic"><i class='bx bx-envelope'></i></a>
+                </div>
+
+                <a href="Jeyachandran-cv_page-0001.jpg" download="Jeya_Chandran_Resume.jpg"
+                    class="btn magnetic">Download Resume</a>
+            </div>
+
+            <div class="home-img fade-in z-index-1">
+                <div class="img-box magnetic">
+                    <img src="20260320_182314.jpg.jpeg"
+                        alt="Jeya Chandran K">
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-down">
+            <a href="#about"><i class='bx bx-chevron-down'></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content fade-in">
+            <h2 class="heading">About <span>Me</span></h2>
+            <div class="about-text-container glass-card">
+                <h3>Final Year Computer Science Student</h3>
+                <p>I am a passionate computer science engineering student with strong programming, problem-solving, and
+                    UI/UX design abilities. I have a keen interest in web development, AI integration, and building
+                    scalable software solutions.</p>
+                <p>As I look forward to beginning my professional career, I aim to apply my technical knowledge,
+                    creativity, and adaptability to contribute meaningfully to impactful projects. My journey is driven
+                    by continuous learning and the desire to build elegant solutions to complex problems.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">7.68</span>
+                        <span class="stat-text">CGPA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <h2 class="heading fade-in">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="skills-box glass-card fade-in">
+                <i class='bx bx-code-curly'></i>
+                <h3>Programming</h3>
+                <div class="skill-tags">
+                    <span title="Python"><i class="devicon-python-plain colored"></i></span>
+                    <span title="Java"><i class="devicon-java-plain colored"></i></span>
+                    <span title="SQL"><i class='bx bx-data'></i></span>
+                </div>
+            </div>
+            <div class="skills-box glass-card fade-in">
+                <i class='bx bx-globe'></i>
+                <h3>Web Technologies</h3>
+                <div class="skill-tags">
+                    <span title="HTML5"><i class="devicon-html5-plain colored"></i></span>
+                    <span title="CSS3"><i class="devicon-css3-plain colored"></i></span>
+                    <span title="JavaScript"><i class="devicon-javascript-plain colored"></i></span>
+                </div>
+            </div>
+            <div class="skills-box glass-card fade-in">
+                <i class='bx bx-wrench'></i>
+                <h3>Tools & Platforms</h3>
+                <div class="skill-tags">
+                    <span title="GitHub"><i class="devicon-github-original"></i></span>
+                    <span title="VS Code"><i class="devicon-vscode-plain colored"></i></span>
+                    <span title="Hugging Face"><i class='bx bx-brain'></i></span>
+                    <span title="Ollama"><i class='bx bx-bot'></i></span>
+                </div>
+            </div>
+            <div class="skills-box glass-card fade-in">
+                <i class='bx bx-palette'></i>
+                <h3>Design Tools</h3>
+                <div class="skill-tags">
+                    <span title="Figma"><i class="devicon-figma-plain colored"></i></span>
+                    <span title="Adobe Photoshop"><i class="devicon-photoshop-plain colored"></i></span>
+                    <span title="Adobe Illustrator"><i class="devicon-illustrator-plain colored"></i></span>
+                </div>
+            </div>
+            <div class="skills-box glass-card fade-in">
+                <i class='bx bx-brain'></i>
+                <h3>Soft Skills</h3>
+                <div class="skill-tags">
+                    <span title="Leadership"><i class='bx bx-group'></i></span>
+                    <span title="Problem Solving"><i class='bx bx-bulb'></i></span>
+                    <span title="Adaptability"><i class='bx bx-refresh'></i></span>
+                    <span title="Communication"><i class='bx bx-conversation'></i></span>
+                    <span title="Teamwork"><i class='bx bx-check-shield'></i></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2 class="heading fade-in">Latest <span>Projects</span></h2>
+        <div class="portfolio-container">
+
+            <div class="portfolio-box glass-card fade-in">
+                <div class="portfolio-content">
+                    <h4>Local ChatGPT (Offline AI)</h4>
+                    <p>Developed a fully offline AI chatbot using Ollama and Docker that allows users to interact with
+                        AI locally without cloud services. Features include privacy-focused AI interaction and fast
+                        responses using locally deployed models.</p>
+                    <div class="tech-stack">
+                        <span>Ollama</span>
+                        <span>Docker</span>
+                        <span>Python</span>
+                    </div>
+                    <div class="portfolio-links">
+                        <a href="#" class="btn-small magnetic"><i class='bx bxl-github'></i> Code</a>
+                        <a href="#" class="btn-small btn-outline magnetic"><i class='bx bx-link-external'></i> Live
+                            Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-box glass-card fade-in">
+                <div class="portfolio-content">
+                    <h4>Social Media Network Analyzer</h4>
+                    <p>Built an AI-driven social network analysis platform using graph algorithms to detect communities
+                        and influencers. Includes sentiment analysis, trend detection, and REST APIs to generate
+                        analytical insights.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>AI/ML</span>
+                        <span>REST API</span>
+                    </div>
+                    <div class="portfolio-links">
+                        <a href="#" class="btn-small magnetic"><i class='bx bxl-github'></i> Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-box glass-card fade-in">
+                <div class="portfolio-content">
+                    <h4>Movie & Anime Streaming UI</h4>
+                    <p>Designed a modern and visually appealing landing page for a streaming platform using Figma with
+                        focus on user experience and interface design.</p>
+                    <div class="tech-stack">
+                        <span>Figma</span>
+                        <span>UI/UX</span>
+                    </div>
+                    <div class="portfolio-links">
+                        <a href="#" class="btn-small magnetic"><i class='bx bxl-figma'></i> Design</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Internships & Certs Section (Experience) -->
+    <section class="experience" id="experience">
+        <h2 class="heading fade-in">My <span>Experience</span></h2>
+        <div class="experience-wrapper">
+
+            <div class="experience-column fade-in">
+                <h3 class="title">Internships</h3>
+                <div class="timeline-box glass-card">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2023</div>
+                        <h3>Frontend Intern</h3>
+                        <h4>Frenzo Tech</h4>
+                        <p>Gained practical experience in frontend development and participated in multiple activities
+                            to improve understanding of web technologies and UI development.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2023</div>
+                        <h3>Full Stack Intern</h3>
+                        <h4>Codsoft</h4>
+                        <p>Developed a simple e-commerce web application where users can browse products, add items to
+                            cart, and simulate checkout functionality using Python, HTML, CSS, JavaScript.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-column fade-in">
+                <h3 class="title">Certifications</h3>
+                <div class="timeline-box glass-card">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3>AWS Academy</h3>
+                        <p>• Generative AI Foundations<br>• Cloud Foundations</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3>Oracle</h3>
+                        <p>• AI Foundations Associate</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3>Databricks</h3>
+                        <p>• Generative AI Foundations</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3>EduBridge & Bytexl</h3>
+                        <p>• Application Designer (EduBridge)<br>• Python for Placement (Bytexl)</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+        <h2 class="heading fade-in">My <span>Education</span></h2>
+        <div class="education-container">
+            <div class="education-box glass-card fade-in">
+                <i class='bx bxs-graduation'></i>
+                <h3>SNS College of Engineering</h3>
+                <h4>Bachelor of Engineering – Computer Science and Technology</h4>
+                <div class="edu-meta">
+                    <span class="year"><i class='bx bx-calendar'></i> 2022 - 2026</span>
+                    <span class="score"><i class='bx bx-award'></i> CGPA: 7.68</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading fade-in">Contact <span>Me</span></h2>
+        <div class="contact-container">
+            <div class="contact-info glass-card fade-in">
+                <h3>Let's Connect</h3>
+                <p>I'm currently looking for new opportunities, my inbox is always open. Whether you have a question or
+                    just want to say hi, I'll try my best to get back to you!</p>
+                <div class="contact-list">
+                    <li><i class='bx bx-envelope'></i> jeyachandran2k19@gmail.com</li>
+                    <li><i class='bx bx-phone'></i> +91 6385755931</li>
+                    <li><i class='bx bx-map'></i> Tamil Nadu, India</li>
+                </div>
+                <div class="social-links-contact">
+                    <a href="https://github.com/Jeyachandran47" target="_blank" class="magnetic"><i
+                            class='bx bxl-github'></i></a>
+                    <a href="https://linkedin.com/in/Jeya-Chandran" target="_blank" class="magnetic"><i
+                            class='bx bxl-linkedin'></i></a>
+                    <a href="https://leetcode.com/Jeyachandran0407/" target="_blank" class="magnetic"><i
+                            class='bx bx-code-alt'></i></a>
+                </div>
+            </div>
+
+            <form action="https://formsubmit.co/jeyachandran2k19@gmail.com" method="POST" class="contact-form fade-in">
+                <!-- Disable Captcha (Optional, keeping it clean) -->
+                <input type="hidden" name="_captcha" value="false">
+                <div class="input-box">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-box">
+                    <input type="number" name="phone" placeholder="Mobile Number">
+                    <input type="text" name="_subject" placeholder="Email Subject" required>
+                </div>
+                <textarea name="message" id="" cols="30" rows="10" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn magnetic">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 by Jeya Chandran K | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home" class="magnetic"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-- Scroll Reveal / Animations / Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
